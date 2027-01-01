@@ -27,6 +27,70 @@ section{padding:90px 0}.white{background:white}.pale{background:var(--p)}.dark{b
 @media(max-width:1000px){.links{gap:10px;font-size:9px}.products{grid-template-columns:repeat(2,1fr)}.finder-box{grid-template-columns:repeat(2,1fr)}.finder-title{grid-column:1/-1}.credentials{grid-template-columns:repeat(2,1fr)}.articles{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:740px){.wrap{width:calc(100% - 30px)}.nav{height:68px}.links{display:none;position:fixed;top:68px;right:0;left:0;background:white;padding:15px 22px 22px;box-shadow:0 15px 25px #10253b18;flex-direction:column;gap:0}.links.open{display:flex}.links a{padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}.nav>.btn{display:none}.hamb{display:block}.hero{min-height:610px}.hero:before{background-position:58% center}.hero-content{padding:70px 0 90px}.hero h1{font-size:clamp(39px,10vw,56px)}.hero p{font-size:12px}.finder{margin-top:-32px}.finder-box{padding:15px;gap:9px}.head{display:block}.head p{margin-top:10px}.story,.viewer,.parts-layout,.contact-grid{grid-template-columns:1fr}.story{gap:25px}.story-photo{height:320px}.story h2{font-size:30px}.viewer{padding:17px;gap:8px}.stage{height:310px;transform:scale(.88);margin:-12px 0}.services,.courses{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(2,1fr)}.cta{display:block;padding:28px}.cta .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
 @media(max-width:470px){section{padding:62px 0}.brand{font-size:12px}.logo{width:37px;height:37px}.finder-box{grid-template-columns:1fr 1fr}.finder-title{grid-column:1/-1}.finder-box .btn{grid-column:1/-1}.product-img{height:135px;padding:8px}.product-body{padding:11px}.product h3{font-size:12px}.product p{font-size:9px;min-height:66px}.product-actions{flex-direction:column}.stats{grid-template-columns:1fr 1fr}.stat{padding:14px}.stat:nth-child(2){border-left:0}.stat:nth-child(3),.stat:nth-child(4){border-top:1px solid var(--line)}.services,.courses{grid-template-columns:1fr}.part-grid{grid-template-columns:1fr}.credentials{grid-template-columns:1fr 1fr}.credential{padding:12px;min-height:125px}.articles{gap:8px}.article img{height:110px}.article div{padding:10px}.article h3{font-size:10px}.contact-info{grid-template-columns:1fr 1fr}.contact-form{grid-template-columns:1fr}.contact-form .full{grid-column:auto}.foot-bottom{display:block}.foot-bottom span{display:block;margin-top:7px}}
+ 
+/* Premium sky identity refresh */
+:root{--n:#102b40;--n2:#183e58;--b:#269fe8;--e:#62c4ff;--p:#e8f7ff;--g:#56a66b;--bg:#f6fbfe;--ink:#172b3a;--muted:#667784;--line:#e3edf3;--max:1280px}
+body{background:var(--bg);color:var(--ink);letter-spacing:-.12px}
+.announce{display:none}
+.header{position:absolute;top:18px;left:0;right:0;z-index:40;background:transparent;border:0}
+.nav{height:72px;padding:0 20px;border:1px solid #ffffff35;border-radius:18px;background:rgba(255,255,255,.13);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);box-shadow:0 12px 40px #07172620}
+.brand{color:#fff;font-size:14px}.brand small{color:#d8eefa}.logo{background:linear-gradient(145deg,#8cdbff,#269fe8);box-shadow:0 8px 24px #269fe855}
+.links{gap:21px;color:#f2faff}.links a:hover{color:#9cddff}
+.header .btn{background:#fff;color:#145b86;border-color:#fff;border-radius:12px}
+.hamb{color:#fff;background:#ffffff18;border-color:#ffffff50}
+.hero{min-height:100svh;align-items:center;background:#0c2639;isolation:isolate}
+.hero:before{display:none}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,24,39,.72),rgba(7,34,53,.44) 54%,rgba(7,34,53,.15)),linear-gradient(0deg,rgba(6,26,42,.56),transparent 55%)}
+.hero-content{max-width:760px;padding:160px 0 130px;text-align:right}
+.eyebrow{color:#bce9ff;font-size:11px;letter-spacing:1px}
+.hero h1{font-size:clamp(46px,7vw,88px);line-height:1.23;letter-spacing:-2px;margin:24px 0}
+.hero h1 span{color:#8bd6ff}
+.hero p{font-size:15px;max-width:590px;color:#e4f3fb;line-height:2.3}
+.hero .btn{padding:14px 23px;border-radius:13px;font-size:12px}
+.hero .btn.white{color:#145b86;background:#fff;border-color:#fff}
+.hero-glass{color:#fff!important;background:#ffffff18!important;border-color:#ffffff70!important;backdrop-filter:blur(14px)}
+.hero-foot{font-size:11px;color:#e0edf5;gap:24px;margin-top:38px}
+.hero-foot span:before{background:#8de1b0}
+.hero-caption{position:absolute;bottom:28px;left:4%;right:4%;display:flex;justify-content:space-between;color:#e5f4fcaa;font-size:10px;letter-spacing:.5px}
+.finder{margin-top:-54px}
+.finder-box{grid-template-columns:1.25fr 1fr 1fr 1fr auto;padding:24px;border-radius:20px;box-shadow:0 24px 65px #1b52751a;border:1px solid #fff}
+.finder-title small,.kicker{color:#269fe8}
+.btn{border-radius:12px}
+section{padding:100px 0}
+.head h2{letter-spacing:-.8px}
+.product,.service,.article,.contact-item,.contact-form{border-radius:20px}
+.product{box-shadow:0 8px 30px #183d5510}
+.product:hover{box-shadow:0 22px 50px #183d5520}
+.product-img{background:linear-gradient(145deg,#f7fcff,#e8f7ff)}
+.tag{border:1px solid #d8eefb}
+.stats{border-radius:20px;box-shadow:0 12px 34px #183d5509}
+.stat strong{color:#269fe8}
+.pale{background:#f0f9fe}
+.dark{background:linear-gradient(135deg,#102b40,#174e70)}
+.viewer{background:linear-gradient(135deg,#163d58,#102b40);border-radius:26px}
+.service{box-shadow:0 8px 28px #183d5508}
+.service:hover{border-color:#b9e5fb;box-shadow:0 18px 42px #183d5514}
+.ico{background:#e8f7ff;color:#269fe8}
+.cta{background:linear-gradient(120deg,#167eb9,#269fe8 55%,#62c4ff);border-radius:25px}
+.footer{background:linear-gradient(135deg,#102b40,#174d6d)}
+.faq-item{border-radius:14px}
+.reveal{transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+@media(max-width:740px){
+.header{top:10px}.nav{height:62px;padding:0 12px;background:rgba(255,255,255,.14)}
+.links{top:72px;right:15px;left:15px;border-radius:15px;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);padding:12px 18px}
+.links a{color:#23475d}
+.hero{min-height:760px;min-height:100svh}
+.hero-shade{background:linear-gradient(0deg,rgba(5,24,39,.82),rgba(7,34,53,.38) 75%)}
+.hero-content{padding:145px 0 125px}
+.hero h1{font-size:clamp(42px,11vw,62px)}
+.hero p{font-size:12px}
+.hero-foot{gap:12px}
+.hero-caption{font-size:8px;bottom:16px}
+.finder{margin-top:-35px}
+.finder-box{padding:16px;border-radius:17px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none}.hero-video{display:none}}
 </style></head>
 <body>
 <div class="announce">فروش پهپاد طبق ضوابط شرکت، به‌صورت حضوری و با ارائه کارت ملی انجام می‌شود · پیش از مراجعه با کارشناسان هماهنگ کنید</div>
@@ -36,13 +100,20 @@ section{padding:90px 0}.white{background:white}.pale{background:var(--p)}.dark{b
 <a class="btn" href="https://wa.me/989177368395?text=سلام، برای دریافت مشاوره از اسپاد سپهر پارسه پیام می‌دهم">درخواست مشاوره ↗</a><button class="hamb" id="hamb" aria-label="منو">☰</button>
 </div></header>
 <main>
-<section class="hero" id="home"><div class="wrap"><div class="hero-content">
-<div class="eyebrow">فناوری پرواز برای کشاورزی هوشمند</div>
-<h1>آینده کشاورزی،<br><span>با قدرت فناوری پرواز</span></h1>
-<p>راهکارهای تخصصی پهپادی در کشاورزی هوشمند، عملیات هوایی و فناوری‌های غیرنظامی؛ از طراحی و تولید تا آموزش، تعمیرات و پشتیبانی.</p>
-<div class="actions"><a class="btn white" href="#products">کشف محصولات ←</a><a class="btn outline" style="color:#fff;border-color:#ffffff77" href="#services">آشنایی با راهکارها</a></div>
-<div class="hero-foot"><span>آغاز فعالیت رسمی از ۱۳۹۷</span><span>آموزش و خدمات تخصصی</span><span>پهپادهای کشاورزی</span></div>
-</div></div></section>
+<section class="hero" id="home">
+<video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="https://sspuav.com/wp-content/uploads/2026/01/sampashi-dar-zamin-keshavarzi-.jpg">
+<source src="https://videos.pexels.com/video-files/3129595/3129595-hd_1920_1080_25fps.mp4" type="video/mp4">
+</video>
+<div class="hero-shade"></div>
+<div class="wrap"><div class="hero-content">
+<div class="eyebrow">SPAD SEPEHR PARS · SMART AGRICULTURE</div>
+<h1>پروازِ فناوری،<br><span>برای آینده‌ای سبزتر</span></h1>
+<p>راهکارهای تخصصی پهپادی برای کشاورزی هوشمند؛ از انتخاب و تأمین پهپاد تا آموزش، عملیات هوایی و پشتیبانی فنی.</p>
+<div class="actions"><a class="btn white" href="#products">کشف ناوگان پهپادی <span>←</span></a><a class="btn hero-glass" href="#services">آشنایی با راهکارها</a></div>
+<div class="hero-foot"><span>فعالیت رسمی از سال ۱۳۹۷</span><span>آموزش و خدمات تخصصی</span><span>فناوری پرواز غیرنظامی</span></div>
+</div></div>
+<div class="hero-caption"><span>فناوری در خدمت زمین</span><span>۲۹°۳۶′ شمالی · شیراز</span></div>
+</section>
 <div class="wrap finder"><form class="finder-box" id="finderForm"><div class="finder-title"><small>SMART SOLUTION FINDER</small><strong>از نیاز مزرعه تا انتخاب راهکار</strong></div>
 <div class="field"><label for="need">نوع نیاز</label><select id="need"><option>خرید پهپاد</option><option>خدمات محلول‌پاشی</option><option>آموزش تخصصی</option><option>تعمیرات و قطعات</option></select></div>
 <div class="field"><label for="capacity">ظرفیت موردنظر</label><select id="capacity"><option>هنوز مطمئن نیستم</option><option>۲۵ لیتری</option><option>۴۰ لیتری پرو</option><option>۴۰ لیتری سوپر</option><option>۷۰ لیتری</option></select></div>
